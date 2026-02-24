@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background-start: #f5e6d3;
+  --background-end: #e8d5c4;
+  --foreground: #5c4033;
+  --card-bg: #fff9f0;
+  --accent: #d4a574;
+}
+
+body {
+  background: linear-gradient(135deg, var(--background-start) 0%, var(--background-end) 100%);
+  color: var(--foreground);
+  font-family: 'Nunito', sans-serif;
+  min-height: 100vh;
+}
+
+* {
+  font-family: 'Nunito', sans-serif;
+}
